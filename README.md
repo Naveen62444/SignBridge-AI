@@ -1,13 +1,39 @@
 # SignBridge AI
 ## Live Sign Recognition, Translation & Learning Assistant
 
-SignBridge AI comes from something personal in my family.
+## Why I started this project
 
-A close family member became deaf after a serious reaction to a penicillin injection when young. I was not born at the time. Later, growing up together in a joint family, I learned small pieces of sign communication. As education, employment and distance changed our lives, we relied more on texts and messages, and without regular practice I lost much of the signing I had learned.
+SignBridge AI is probably the most personal project I have worked on.
 
-Years later, I noticed that I sometimes became unsure when communicating with another Deaf or non-speaking person. Typing on a screen can help, but it is awkward when no device is available, when somebody is at a distance or when the two people do not share the same spoken language.
+The idea goes back much further than my MSc, my interest in AI, or even learning Python.
 
-That is where SignBridge started.
+Growing up, I lived in a joint family with my parents, relatives and cousins. One of my older cousins had been deaf from a very young age following a serious medical event that happened before I was born.
+
+Because we lived together, communication did not feel unusual to me. I picked up small pieces of sign communication naturally from being around family. I was never fluent, but I knew enough to understand some signs and communicate in simple ways.
+
+Life changed as we grew older.
+
+Education, work and distance meant we were no longer living together. My cousin eventually moved to Hyderabad, and like many families in the 2000s, we started relying more on SMS and text messages to stay in contact.
+
+Without regular practice, I slowly forgot much of the signing I had learned. I did not really think about that for years.
+
+Later in life, I found myself in situations where I wanted to communicate with a Deaf or non-speaking person and realised how uncertain it can feel when two people do not share the same communication method.
+
+Of course, I could take out a phone and type. But that made me think:
+
+**What if there is no convenient screen between us?**
+
+**What if the person is standing some distance away?**
+
+**What if we do not share the same spoken language?**
+
+**What if I want to communicate naturally instead of constantly passing a phone backwards and forwards?**
+
+And, personally, what if technology could help me learn again some of what I had forgotten?
+
+That question became the beginning of SignBridge AI.
+
+I started wondering whether the computer-vision tools I was learning could help reduce that communication gap. Not by pretending AI can replace sign language, interpreters or the Deaf community, but by creating another communication tool for situations where two people do not share the same language.
 
 ## Product vision
 
@@ -102,6 +128,35 @@ python scripts/train_static_classifier.py \
   --csv data/processed/static_landmarks.csv \
   --output models/static_sign_classifier.joblib
 ```
+
+## What I want to learn while building it
+
+SignBridge is not only about getting a high machine-learning accuracy score for me.
+
+I want the project to push me further into computer vision, temporal deep learning, accessibility-focused software design, real-time inference, multilingual NLP, privacy-aware architecture and human-computer interaction.
+
+Most importantly, I want to learn how to build technology **with the people who would actually use it**, rather than assuming I understand their needs from the outside. My personal experience is the reason I care about this problem, but it does not make me an expert in Deaf culture or sign linguistics.
+
+Future vocabulary, lesson design, translation quality and user experience should therefore be reviewed with Deaf sign-language users, fluent signers, teachers and interpreters.
+
+## Privacy, trust and uncertainty
+
+A live camera application can process hands, faces and body movement, so privacy cannot be an afterthought.
+
+My preferred direction is local/on-device processing wherever practical. Video should not be stored automatically. If recording is ever required for learning or research, the user should understand what is being recorded, why it is needed, where it is stored and how it can be deleted.
+
+The model should also be honest when it does not know. I would rather display:
+
+```text
+I am not confident enough to translate this sign.
+Please try again.
+```
+
+than confidently show the wrong message.
+
+SignBridge is an accessibility research project. It is not intended to replace qualified interpreters for medical treatment, legal proceedings, emergency communication or other high-consequence situations.
+
+The goal is simpler: make everyday communication and learning a little easier while I continue to improve the underlying technology responsibly.
 
 ## Roadmap
 
